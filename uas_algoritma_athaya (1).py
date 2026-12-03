@@ -13,7 +13,7 @@ print("=== PROGRAM PEMBAGI ALOKASI WAKTU BELAJAR ===")
 
 # Input nama
 nama_mahasiswa = input("Masukkan Nama Mahasiswa: ")
-
+nim_mahasiswa = input("Masukan NIM: ")
 # Input awal
 waktu_luang = int(input("Masukkan total waktu luang hari ini (menit): "))
 n = int(input("Masukkan jumlah kegiatan: "))
@@ -46,6 +46,7 @@ else:
 
     print("\n===== HASIL ALOKASI WAKTU =====")
     print(f"Nama Mahasiswa : {nama_mahasiswa}")
+    print(f"NIM Mahasiswa : {nim_mahasiswa}")
 
     # Perhitungan alokasi waktu
     for i in range(n):
